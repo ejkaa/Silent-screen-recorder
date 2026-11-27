@@ -6,6 +6,13 @@ It runs silently: no window, no tray icon, nothing appears while it is recording
 
 Ideal for recording exam questions on school computers while saving it into your flash drive.
 
+## Initialization
+
+The ffmpeg program is **not** included in this repository (the files are large). To make the recorder work after cloning:
+
+1. Download a Windows build of ffmpeg from <https://www.gyan.dev/ffmpeg/builds/> (the **release essentials** build).
+2. Extract it and copy its `bin` folder into `background_files`, so that `background_files\bin\ffmpeg.exe` exists.
+
 ## How to use
 
 **To start recording:** double-click the `start_recording.vbs` file.
@@ -34,13 +41,6 @@ record_2026-11-27_17-22-55.mp4
 - The **entire** screen is recorded. If you use more than one monitor, all of them are captured in one video.
 - Copy-protected video (for example Netflix, Disney+ and some other streaming apps) will show up as a **black area** in the recording. This is a protection built into those apps and cannot be worked around. Everything else records normally.
 - You can start a new recording any time after stopping the previous one. Each one becomes its own file.
-
-## Setting it up from this repository
-
-The ffmpeg program is **not** included in this repository (the files are large). To make the recorder work after cloning:
-
-1. Download a Windows build of ffmpeg from <https://www.gyan.dev/ffmpeg/builds/> (the **release essentials** build).
-2. Extract it and copy its `bin` folder into `background_files`, so that `background_files\bin\ffmpeg.exe` exists.
 
 ## If it doesn't seem to work
 
