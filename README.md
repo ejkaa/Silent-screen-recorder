@@ -14,7 +14,7 @@ Nothing to install, just download or clone this project, copy the whole folder o
 
 **To start recording:** double-click the `start_recording.vbs` file.
 
-Nothing will appear on your screen — that is normal. Recording begins immediately. You may notice slight glitching of the cursor. You can now close the file explorer to leave no trace; it will not affect the recording.
+Nothing will appear on your screen — that is normal. Recording begins immediately (or might take a few seconds). You may notice slight glitching of the cursor. You can now close the file explorer to leave no trace; it will not affect the recording.
 
 **To stop recording:** press `Ctrl + Esc`.
 
