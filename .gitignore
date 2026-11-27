@@ -1,0 +1,10 @@
+# ffmpeg binaries are large and third-party - not stored in the repo.
+# Keep only our own recorder script inside background_files.
+background_files/*
+!background_files/recorder.ps1
+
+# Personal screen recordings - never commit these.
+recordings/
+
+# JetBrains IDE settings.
+.idea/
