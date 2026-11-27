@@ -10,7 +10,7 @@ Ideal for recording exam questions on school computers while saving it into your
 
 The ffmpeg program is **not** included in this repository (the files are large). To make the recorder work after cloning:
 
-1. Download a Windows build of ffmpeg from <https://www.gyan.dev/ffmpeg/builds/> (the **release essentials** build).
+1. Install ffmpeg by running `winget install "FFmpeg (Essentials Build)"` (the **release essentials** build — <https://www.gyan.dev/ffmpeg/builds/>). 
 2. Extract it and copy its `bin` folder into `background_files`, so that `background_files\bin\ffmpeg.exe` exists.
 
 ## How to use
