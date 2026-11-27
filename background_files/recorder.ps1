@@ -5,8 +5,14 @@
 $ErrorActionPreference = 'SilentlyContinue'
 
 $base   = $PSScriptRoot
+
+# Prefer the bundled ffmpeg (so the USB works on PCs with nothing installed);
+# otherwise fall back to an ffmpeg on PATH (e.g. installed via winget).
 $ffmpeg = Join-Path $base 'bin\ffmpeg.exe'
-if (-not (Test-Path $ffmpeg)) { exit }
+if (-not (Test-Path $ffmpeg)) {
+    $onPath = Get-Command ffmpeg -ErrorAction SilentlyContinue
+    if ($onPath) { $ffmpeg = $onPath.Source } else { exit }
+}
 
 $recDir = Join-Path (Split-Path $base -Parent) 'recordings'
 if (-not (Test-Path $recDir)) { New-Item -ItemType Directory -Path $recDir | Out-Null }
