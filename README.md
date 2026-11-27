@@ -8,7 +8,7 @@ Ideal for recording exam questions on school computers while saving it into your
 
 ## Initialization
 
-Nothing to install. Everything the recorder needs, including ffmpeg, is already included. Download or clone this project, copy the whole folder onto your flash drive (keep all the files together), and you are ready to use it.
+Nothing to install, just download or clone this project, copy the whole folder onto your flash drive (keep all the files together), and you are ready to use it. 
 
 ## How to use
 
